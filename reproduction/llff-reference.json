@@ -1,0 +1,71 @@
+{
+  "source": "https://arxiv.org/html/2602.20933v1#S3.T1",
+  "table": 1,
+  "dataset": "LLFF",
+  "scope": "Selected published rows. No independent rerun.",
+  "metrics": [
+    {
+      "method": "3DGS",
+      "training_views": 3,
+      "psnr_db": 19.17,
+      "ssim": 0.646,
+      "lpips": 0.268
+    },
+    {
+      "method": "3DGS",
+      "training_views": 6,
+      "psnr_db": 23.74,
+      "ssim": 0.807,
+      "lpips": 0.162
+    },
+    {
+      "method": "3DGS",
+      "training_views": 9,
+      "psnr_db": 25.44,
+      "ssim": 0.86,
+      "lpips": 0.096
+    },
+    {
+      "method": "DropGaussian",
+      "training_views": 3,
+      "psnr_db": 20.33,
+      "ssim": 0.709,
+      "lpips": 0.201
+    },
+    {
+      "method": "DropGaussian",
+      "training_views": 6,
+      "psnr_db": 24.58,
+      "ssim": 0.83,
+      "lpips": 0.125
+    },
+    {
+      "method": "DropGaussian",
+      "training_views": 9,
+      "psnr_db": 25.85,
+      "ssim": 0.864,
+      "lpips": 0.093
+    },
+    {
+      "method": "DropAnSH-GS",
+      "training_views": 3,
+      "psnr_db": 20.68,
+      "ssim": 0.724,
+      "lpips": 0.194
+    },
+    {
+      "method": "DropAnSH-GS",
+      "training_views": 6,
+      "psnr_db": 24.76,
+      "ssim": 0.837,
+      "lpips": 0.116
+    },
+    {
+      "method": "DropAnSH-GS",
+      "training_views": 9,
+      "psnr_db": 26.24,
+      "ssim": 0.875,
+      "lpips": 0.088
+    }
+  ]
+}
